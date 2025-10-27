@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartStore — Магазин смартфонов</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+/>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">SmartStore</div>
+      <nav class="nav">
+        <a href="#" class="active">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="#">Доставка</a>
+        <a href="#">Контакты</a>
+      </nav>
+      <div class="actions">
+        <input type="text" placeholder="Поиск..." class="search">
+        <a href="#" class="cart">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Открой для себя новый смартфон</h1>
+        <p>Официальная техника Apple, Samsung, Xiaomi и других брендов с гарантией и быстрой доставкой по всей Беларуси.</p>
+        <a href="catalog.html" class="btn">Перейти в каталог</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero-phone.png" alt="Смартфоны">
+      </div>
+    </div>
+  </section>
+<section class="brands">
+  <h2>Популярные бренды</h2>
+  <div class="brands-slider">
+    <div class="brands-track">
+      <img src="images/apple-logo.png" alt="Apple">
+      <img src="images/samsung-logo.png" alt="Samsung">
+      <img src="images/xiaomi-logo.png" alt="Xiaomi">
+      <img src="images/nothing-logo.png" alt="Nothing">
+      <img src="images/honor-logo.png" alt="HONOR">
+      <img src="images/google-logo.png" alt="Google">
+      <img src="images/realme-logo.png" alt="Realme">
+      <img src="images/POCO-Emblem.png" alt="POCO">
+      <img src="images/vivo.png" alt="vivo">
+      <img src="images/Oppo-Logo.wine.png" alt="oppo">
+      <img src="images/infinix-logo.png" alt="Infinix">
+       <img src="images/tecno-logo.png" alt="TECNO">
+    </div>
+  </div>
+</section>
+
+
+  <section class="container featured">
+    <h2>Хиты продаж</h2>
+    <div class="product-grid">
+      <a href="product.html" class="product-card">
+        <img src="images/iphone14.jpg" alt="iPhone 14">
+        <div class="product-info">
+          <div class="product-name">Apple iPhone 14 128 ГБ</div>
+          <div class="product-price">1990 руб</div>
+        </div>
+      </a>
+
+      <a href="product.html" class="product-card">
+        <img src="images/s23.jpg" alt="Galaxy S23">
+        <div class="product-info">
+          <div class="product-name">Samsung Galaxy S23 256 ГБ</div>
+          <div class="product-price">1630 руб</div>
+        </div>
+      </a>
+
+      <a href="product.html" class="product-card">
+        <img src="images/xiaomi14.jpg" alt="Xiaomi 14">
+        <div class="product-info">
+          <div class="product-name">Xiaomi 14 Pro 512 ГБ</div>
+          <div class="product-price">1299 руб</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="advantages">
+    <div class="container">
+      <h2>Почему выбирают нас</h2>
+      <div class="adv-grid">
+        <div class="adv-card">
+          <img src="images/deli.png" alt="">
+          <h3>Быстрая доставка</h3>
+          <p>Доставляем за 1–3 дня по всей Беларуси.</p>
+        </div>
+        <div class="adv-card">
+          <img src="images/warrenty.png" alt="">
+          <h3>Официальная гарантия</h3>
+          <p>Гарантия от производителя до 2 лет.</p>
+        </div>
+        <div class="adv-card">
+          <img src="images/pay.png" alt="">
+          <h3>Удобная оплата</h3>
+          <p>Оплата картой, переводом или при получении.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 SmartStore — Магазин смартфонов</p>
+      <p>+375(29)666-66-66 | info@smartstore.by</p>
+    </div>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper('.brands-swiper', {
+    slidesPerView: 5,
+    spaceBetween: 30,
+    loop: true,
+    allowTouchMove: false, // запрет ручного свайпа
+    speed: 4000, // скорость движения
+    autoplay: {
+      delay: 0, // без пауз
+      disableOnInteraction: false,
+    },
+    freeMode: true,
+    freeModeMomentum: false,
+    grabCursor: false,
+    breakpoints: {
+      320: { slidesPerView: 2, spaceBetween: 20 },
+      480: { slidesPerView: 3 },
+      768: { slidesPerView: 4 },
+      1024: { slidesPerView: 5 },
+    },
+  });
+</script>
+
+
+</body>
+
+</html>
